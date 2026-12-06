@@ -1,8 +1,10 @@
 <p align="center">
+  <a href="https://github.com/TikyParkinson">
   <picture>
       <source media="(max-width: 680px)" srcset="assets/identity-small.svg">
       <img src="assets/identity.svg" width="100%" alt="TikyParkinson · Backend engineer · Java, Spring Boot and AI agent security">
     </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -35,19 +37,21 @@
 <details open>
   <summary><strong>Technology stack</strong></summary>
   <p></p>
+  <a href="https://github.com/TikyParkinson/mcp-agent-guardrails-spring-boot-starter">
   <picture>
       <source media="(max-width: 680px)" srcset="assets/toolkit-small.svg">
       <img src="assets/toolkit.svg" width="100%" alt="Java · Spring Boot · Maven · Model Context Protocol">
     </picture>
+  </a>
 </details>
 
 <details open>
   <summary><strong>Commits and contributions</strong></summary>
   <p></p>
   <p align="center">
-    <img src="https://github-stats-extended.vercel.app/api?username=TikyParkinson&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;custom_title=TikyParkinson%20GitHub%20Stats" width="388" alt="TikyParkinson GitHub statistics, including stars, commits in the past year, pull requests and issues">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TikyParkinson&amp;theme=tokyonight&amp;utcOffset=0" width="388" alt="Commits by hour of day in UTC">
+    <a href="https://github.com/TikyParkinson#js-contribution-activity-description"><img src="https://github-stats-extended.vercel.app/api?username=TikyParkinson&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;custom_title=TikyParkinson%20GitHub%20Stats&amp;show=contributions&amp;hide=commits" width="388" alt="GitHub statistics, including all-time contributions, stars, pull requests and issues"></a>
   </p>
+  <p align="center"><sub>All-time contributions include publicly shared private activity. Pull request and issue totals reflect data available to the stats service.</sub></p>
   <p align="center">
     <a href="https://github.com/TikyParkinson#js-contribution-activity-description">Explore individual days</a> ·
     <a href="https://github.com/TikyParkinson/mcp-agent-guardrails-spring-boot-starter/commits/develop/">MCP Agent Guardrails history</a>
@@ -57,10 +61,12 @@
 <details open>
   <summary><strong>Contribution streaks</strong></summary>
   <p></p>
+  <a href="https://github.com/TikyParkinson#js-contribution-activity-description">
   <picture>
     <source media="(max-width: 680px)" srcset="https://streak-stats.demolab.com/?user=TikyParkinson&amp;background=0A1428&amp;border=254565&amp;stroke=254565&amp;ring=35C9F8&amp;fire=65E4DE&amp;currStreakNum=F0F7FF&amp;sideNums=F0F7FF&amp;currStreakLabel=57D6FF&amp;sideLabels=89DFFF&amp;dates=9FBAD3&amp;border_radius=16&amp;card_width=495&amp;card_height=195">
     <img src="https://streak-stats.demolab.com/?user=TikyParkinson&amp;background=0A1428&amp;border=254565&amp;stroke=254565&amp;ring=35C9F8&amp;fire=65E4DE&amp;currStreakNum=F0F7FF&amp;sideNums=F0F7FF&amp;currStreakLabel=57D6FF&amp;sideLabels=89DFFF&amp;dates=9FBAD3&amp;border_radius=16&amp;card_width=860&amp;card_height=172" width="100%" alt="All-time GitHub contributions, current streak and longest streak">
   </picture>
+  </a>
 </details>
 
 <details open>
