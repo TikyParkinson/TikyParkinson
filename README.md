@@ -45,7 +45,7 @@
   <summary><strong>Commits and contributions</strong></summary>
   <p></p>
   <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TikyParkinson&amp;theme=tokyonight" width="388" alt="GitHub activity totals for stars, commits, pull requests, issues and repositories">
+    <img src="https://github-stats-extended.vercel.app/api?username=TikyParkinson&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;custom_title=TikyParkinson%20GitHub%20Stats" width="388" alt="TikyParkinson GitHub statistics, including stars, commits in the past year, pull requests and issues">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TikyParkinson&amp;theme=tokyonight&amp;utcOffset=0" width="388" alt="Commits by hour of day in UTC">
   </p>
   <p align="center">
