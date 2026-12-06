@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="112" viewBox="0 0 860 112" role="img" aria-label="Discuss MCP Agent Guardrails on GitHub">
+<title>Discuss MCP Agent Guardrails on GitHub</title>
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="0.4"><stop stop-color="#0c2339"/><stop offset=".5" stop-color="#091427"/><stop offset="1" stop-color="#131c3a"/></linearGradient>
+  <linearGradient id="ice"><stop stop-color="#64ede0"/><stop offset=".55" stop-color="#4ecaff"/><stop offset="1" stop-color="#a091ff"/></linearGradient>
+  <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#81ccff" opacity=".18"/></pattern>
+  <clipPath id="photo"><circle cx="106" cy="106" r="65"/></clipPath>
+  <style>text{font-family:Arial,Helvetica,sans-serif}@media (prefers-reduced-motion:no-preference){.flow{animation:travel 6s linear infinite}@keyframes travel{to{stroke-dashoffset:-144}}}</style>
+</defs>
+<rect x="1" y="1" width="858" height="110" rx="19" fill="url(#base)" stroke="#254565" stroke-width="2"/>
+<text x="34" y="50" font-size="26" fill="#eff7ff" font-weight="600" text-anchor="start" letter-spacing="0">MCP Agent Guardrails</text><text x="34" y="83" font-size="19" fill="#b7d6eb" font-weight="400" text-anchor="start" letter-spacing="0">Questions, bug reports and ideas</text><rect x="596" y="30" width="231" height="52" rx="12" fill="#66e7dc"/><path d="M786 62l14 -14m-13 0h13v13" stroke="#09223b" stroke-width="2.5" fill="none"/><text x="623" y="63" font-size="21" fill="#09223b" font-weight="700" text-anchor="start" letter-spacing="0">GitHub Issues</text>
+</svg>
