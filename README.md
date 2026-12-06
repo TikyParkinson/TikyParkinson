@@ -45,9 +45,6 @@
   <summary><strong>Commits and contributions</strong></summary>
   <p></p>
   <p align="center">
-    <img src="https://contribkit.app/user/TikyParkinson.svg?palette=onedark&amp;shape=rounded&amp;background=%230A1428" width="100%" alt="Daily GitHub contributions over the past year. Dark slate cells mark days with no contributions. Blue, teal and violet show higher activity.">
-  </p>
-  <p align="center">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TikyParkinson&amp;theme=tokyonight" width="388" alt="GitHub activity totals for stars, commits, pull requests, issues and repositories">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TikyParkinson&amp;theme=tokyonight&amp;utcOffset=0" width="388" alt="Commits by hour of day in UTC">
   </p>
